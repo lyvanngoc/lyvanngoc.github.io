@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ly Van Ngoc — Academic Webpage</title>
+  <meta name="description" content="Personal academic webpage of Ly Van Ngoc: research in fractional calculus, numerical analysis, functional analysis, algebra, and post-quantum cryptography." />
+
+  <!-- MathJax hỗ trợ hiển thị công thức toán LaTeX ($...$) -->
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8f9fb;
+      --text: #1f2937;
+      --muted: #52606d;
+      --accent: #1d4e89;
+      --border: #e5e7eb;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+      font-size: 16.5px;
+    }
+
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 40px 22px 64px;
+    }
+
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 22px;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      color: #111827;
+    }
+
+    .affiliation {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.98rem;
+      color: var(--muted);
+      margin: 0 0 14px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.92rem;
+    }
+
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+
+    .links a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    nav {
+      margin-top: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.9rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-right: 18px;
+    }
+
+    nav a:hover { color: var(--accent); }
+
+    section {
+      margin-bottom: 34px;
+    }
+
+    h2 {
+      font-size: 1.28rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin: 0 0 14px;
+    }
+
+    h3 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--muted);
+      margin: 20px 0 10px;
+    }
+
+    ul.clean {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+
+    ul.clean li {
+      margin-bottom: 8px;
+    }
+
+    .paper {
+      padding: 12px 16px;
+      margin-bottom: 12px;
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 4px 4px 0;
+    }
+
+    .paper-title {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .paper-meta {
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .paper-links {
+      margin-top: 6px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.88rem;
+    }
+
+    .paper-links a {
+      color: var(--accent);
+      text-decoration: none;
+      margin-right: 12px;
+    }
+
+    .paper-links a:hover { text-decoration: underline; }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 24px 16px 48px; }
+      h1 { font-size: 1.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Ly Van Ngoc</h1>
+      <p class="affiliation">Independent Researcher · Quang Tri, Vietnam</p>
+      <div class="links">
+        <a href="mailto:Ngoclyvan@gmail.com">Ngoclyvan@gmail.com</a>
+        <a href="https://github.com/lyvanngoc" target="_blank" rel="noopener">GitHub</a>
+        <!-- Thay dấu # bằng đường link ORCID, Google Scholar hoặc tệp CV.pdf khi có -->
+        <a href="#" target="_blank" rel="noopener">ORCID</a>
+        <a href="#" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="#" target="_blank" rel="noopener">CV (PDF)</a>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#interests">Research Interests</a>
+        <a href="#publications">Publications &amp; Preprints</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I am an independent researcher in mathematics and applied cryptography based in Quang Tri, Vietnam.
+        My work focuses on analytical theory for nonlocal fractional boundary value problems, optimal mesh
+        construction and superconvergence in product integration, operator-norm inequalities, algebraic
+        structures, and reproducible side-channel analysis for post-quantum cryptographic implementations.
+      </p>
+    </section>
+
+    <section id="interests">
+      <h2>Research Interests</h2>
+      <ul class="clean">
+        <li>Fractional Calculus and Nonlocal Boundary Value Problems (Caputo operators, Green functions, resonance)</li>
+        <li>Numerical Analysis and Approximation Theory (product integration, order-optimal meshes, superconvergence)</li>
+        <li>Functional Analysis and Operator Theory (weighted Hardy-type inequalities, operator norms)</li>
+        <li>Algebraic Graph Theory, Commutative Algebra, and Functional Equations</li>
+        <li>Post-Quantum Cryptography (FIPS 203 ML-KEM implementation, side-channel leakage assessment)</li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications &amp; Preprints</h2>
+
+      <h3>Preprints &amp; Manuscripts</h3>
+      <div class="paper">
+        <div class="paper-title">
+          Order-optimal meshes and curvature-dependent superconvergence for nonlocal Caputo problems
+        </div>
+        <div class="paper-meta">
+          Ly Van Ngoc · 2026 · Submitted manuscript
+        </div>
+        <div class="paper-links">
+          <!-- Khi tải PDF lên kho lưu trữ, thay # bằng tên tệp, ví dụ: files/caputo_meshes.pdf -->
+          <a href="#">[Preprint PDF]</a>
+        </div>
+      </div>
+
+      <!-- Thầy sao chép khối <div class="paper">...</div> ở trên để thêm từng bài báo khác -->
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="mailto:Ngoclyvan@gmail.com">Ngoclyvan@gmail.com</a><br />
+        Location: Quang Tri, Vietnam
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Ly Van Ngoc. Hosted on GitHub Pages.
+    </footer>
+  </div>
+</body>
+</html>
