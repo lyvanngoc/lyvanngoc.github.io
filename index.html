@@ -47,6 +47,22 @@
       margin-bottom: 32px;
     }
 
+    .header-top {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .avatar {
+      width: 118px;
+      height: 118px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 2px solid var(--border);
+      flex-shrink: 0;
+    }
+
     h1 {
       margin: 0 0 6px;
       font-size: 2rem;
@@ -59,7 +75,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 0.98rem;
       color: var(--muted);
-      margin: 0 0 14px;
+      margin: 0 0 12px;
     }
 
     .links {
@@ -81,7 +97,7 @@
     }
 
     nav {
-      margin-top: 16px;
+      margin-top: 18px;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 0.9rem;
     }
@@ -168,6 +184,8 @@
 
     @media (max-width: 600px) {
       .container { padding: 24px 16px 48px; }
+      .header-top { flex-direction: column; align-items: flex-start; gap: 14px; }
+      .avatar { width: 96px; height: 96px; }
       h1 { font-size: 1.65rem; }
     }
   </style>
@@ -175,15 +193,19 @@
 <body>
   <div class="container">
     <header>
-      <h1>Ly Van Ngoc</h1>
-      <p class="affiliation">Independent Researcher · Quang Tri, Vietnam</p>
-      <div class="links">
-        <a href="mailto:Ngoclyvan@gmail.com">Ngoclyvan@gmail.com</a>
-        <a href="https://github.com/lyvanngoc" target="_blank" rel="noopener">GitHub</a>
-        <!-- Thay dấu # bằng đường link ORCID, Google Scholar hoặc tệp CV.pdf khi có -->
-       <a href="https://orcid.org/0009-0007-0360-7579" target="_blank" rel="noopener">ORCID</a>
-        <a href="#" target="_blank" rel="noopener">Google Scholar</a>
-        <a href="#" target="_blank" rel="noopener">CV (PDF)</a>
+      <div class="header-top">
+        <img src="ACD.png" alt="Ly Van Ngoc" class="avatar" />
+        <div>
+          <h1>Ly Van Ngoc</h1>
+          <p class="affiliation">Independent Researcher · Quang Tri, Vietnam</p>
+          <div class="links">
+            <a href="mailto:Ngoclyvan@gmail.com">Ngoclyvan@gmail.com</a>
+            <a href="https://github.com/lyvanngoc" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://orcid.org/0009-0007-0360-7579" target="_blank" rel="noopener">ORCID</a>
+            <a href="#" target="_blank" rel="noopener">Google Scholar</a>
+            <a href="#" target="_blank" rel="noopener">CV (PDF)</a>
+          </div>
+        </div>
       </div>
       <nav>
         <a href="#about">About</a>
@@ -226,12 +248,9 @@
           Ly Van Ngoc · 2026 · Submitted manuscript
         </div>
         <div class="paper-links">
-          <!-- Khi tải PDF lên kho lưu trữ, thay # bằng tên tệp, ví dụ: files/caputo_meshes.pdf -->
           <a href="#">[Preprint PDF]</a>
         </div>
       </div>
-
-      <!-- Thầy sao chép khối <div class="paper">...</div> ở trên để thêm từng bài báo khác -->
     </section>
 
     <section id="contact">
